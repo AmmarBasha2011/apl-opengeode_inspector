@@ -1,0 +1,20 @@
+{
+  "name": "opengeode_inspector",
+  "package": "OpenGeode-Inspector",
+  "version": "1.0.0",
+  "title": "مكتبة opengeode_inspector — مكتبة opengeode_inspector للغة APL للغة APL",
+  "description": "مكتبة opengeode_inspector للغة APL. كلمات عربية للغة APL تلف حزمة opengeode_inspector.",
+  "entry": "opengeode_inspector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "OpenGeode-Inspector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opengeode_inspector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opengeode_inspector"
+}
